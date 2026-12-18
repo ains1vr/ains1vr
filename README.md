@@ -1,2 +1,2 @@
 Whatsup, it's Lee
-Only using GitHub to larp and farm aura
+ Only using GitHub to larp and farm aura
