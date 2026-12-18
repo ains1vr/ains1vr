@@ -1,5 +1,3 @@
-# hey, i'm lee 🌙
-
-*i like to chill* ✨
-
+# WHATSUPP, I'm Lee
+*i like to chill* 
 > low effort, high aura.
