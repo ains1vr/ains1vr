@@ -1,3 +1,3 @@
-# WHATSUPP, I'm Lee
+*Whatsup*
 *i like to chill* 
-> low effort, high aura.
+*low effort, high aura*
