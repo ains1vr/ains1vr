@@ -1,3 +1,3 @@
-*Whatsup*
-*i like to chill* 
-*low effort, high aura*
+Whatsup, it's Lee
+
+Only using GitHub to larp and farm aura
